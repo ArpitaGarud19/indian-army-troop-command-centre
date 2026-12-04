@@ -1,35 +1,40 @@
-# 🇮🇳 Indian Army Troop Command Centre
+# Indian Army Troop Command Centre — Demo
 
-An AI-powered Indian Army Troop Command Centre dashboard designed to provide a modern interface for troop management, operational monitoring, and military data visualization.
+A Next.js 14 + React + MongoDB administrative task-management prototype. Includes an olive-green responsive dashboard, light/dark themes, 26 NATO phonetic-alphabet unit labels, role-based admin/troop demo sign-in, task creation, status updates, schedule, summary reports and fictional location markers.
 
-## 🚀 Project Overview
+> This is an independent demonstration project, not an official Indian Army website or system. It uses fictional sample data and does not implement live troop tracking, deployment mapping, routes or operational planning.
 
-This project demonstrates a modern digital command centre interface with a focus on military operations and information management.
+## Requirements
+- Node.js 20+
+- MongoDB Community Server or MongoDB Atlas
 
-## ✨ Features
-- Modern command centre dashboard
-- Troop management interface
-- Operational data visualization
-- Responsive user interface
-- Military-inspired design
+## Run locally
+1. Extract the ZIP and open the folder in VS Code.
+2. Run `npm install`.
+3. Copy `.env.example` to `.env.local`.
+4. Set `MONGODB_URI`, `MONGODB_DB` and a strong random `JWT_SECRET`.
+5. Start MongoDB locally or use an Atlas connection string.
+6. Run `npm run dev` and open http://localhost:3000.
 
-## 🛠️ Technologies Used
-- HTML
-- CSS
-- JavaScript
-- [Add your actual frameworks and technologies]
+## Demo sign-in
+- Admin: `admin@demo.local` / `Demo@12345`
+- Troop: select a unit, enter a display name and use `Troop@12345`
 
-## 👩‍💻 Developer
+Set `ADMIN_EMAIL`, `ADMIN_PASSWORD` and `TROOP_DEMO_PASSWORD` in `.env.local` before sharing or deploying. Replace the demo login mechanism with individually provisioned accounts before real use.
 
-**Arpita Garud**
+## Main features
+- Admin can view all 26 unit labels, create tasks, and update task statuses.
+- Troop demo accounts can see and update tasks for their selected unit.
+- Task data persists in MongoDB; the UI has sample fallback data if the database is unavailable.
+- Light and dark themes.
+- Responsive desktop/mobile layout.
+- Print-friendly summary report.
 
-AI Engineering Student | AI/ML Developer
-
-## 🔗 Project Links
-
-- GitHub Repository: https://github.com/ArpitaGarud19/indian-army-troop-command-centre
-- Live Demo: Add your deployed project link here.
-
----
-
-Created by Arpita Garud.
+## Important production checklist
+This starter is a functional demo, not production-ready for sensitive data. Before any real deployment:
+- Use a strong unique JWT secret and HTTPS.
+- Replace shared demo access codes with individual accounts, secure password hashing, account recovery and MFA.
+- Add rate limiting, CSRF protections, audit logs, input validation, monitoring and backups.
+- Restrict access by least privilege and review authorization on every API route.
+- Do not store classified, sensitive, real-time location or operational military information.
+- Obtain all required organizational authorization and security review.
